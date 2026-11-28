@@ -27,3 +27,8 @@ A simple and interactive scoreboard built as a Scrimba Solo Project.
 ## Project
 
 This project was created as part of the Scrimba Frontend Developer Path Solo Projects.
+
+## Screenshot
+
+<img width="552" height="507" alt="image" src="https://github.com/user-attachments/assets/e2239ab3-dc72-4626-ae44-2ea296553b2c" />
+
