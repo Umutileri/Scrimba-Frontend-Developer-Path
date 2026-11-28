@@ -1,0 +1,37 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Basketball Scoreboard</title>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <h1 class="main-title">Scoreboard</h1>
+        <div class="container">
+            
+            <div class="home-section section">
+                <h3 class="section-title">HOME</h3>
+                <h2 class="section-score" id="home-score">0</h2>
+                <div class="action-buttons">
+                    <button class="btn" id="home-one" onclick="hPlusOne()">+1</button>
+                    <button class="btn" id="home-two" onclick="hPlusTwo()">+2</button>
+                    <button class="btn" id="home-three" onclick="hPlusThree()">+3</button>
+                </div>
+            </div>
+            <div class="away-section section">
+                <h3 class="section-title">AWAY</h3>
+                <h2 class="section-score" id="away-score">0</h2>
+                  <div class="action-buttons">
+                    <button class="btn" id="away-one" onclick="aPlusOne()">+1</button>
+                    <button class="btn" id="away-two" onclick="aPlusTwo()">+2</button>
+                    <button class="btn" id="away-three" onclick="aPlusThree()">+3</button>
+                </div>
+            </div>
+        </div>
+        <button class="new-game" onclick="resetGame()">New Game!</button>
+        <script src="index.js"></script>
+    </body>
+</html>
