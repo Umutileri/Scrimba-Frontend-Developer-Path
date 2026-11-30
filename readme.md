@@ -6,6 +6,7 @@
 
 <p align="center">
   <b>Learning by building. Growing with every project.</b>
+  **🌐 [View My Projects – Live Demo]https://umut-frontend-projects.netlify.app/**
   <br/>
   A collection of my projects, exercises, and progress throughout the Scrimba Frontend Developer Path.
 </p>
