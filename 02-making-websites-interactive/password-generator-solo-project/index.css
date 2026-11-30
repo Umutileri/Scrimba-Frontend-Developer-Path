@@ -1,0 +1,108 @@
+:root {
+  --green-primary: #bbff33;
+  --bg-primary: #1f2937;
+  --bg-second: #4b5563;
+  --text-light: #f3f4f6;
+  --text-second: #9ca3af;
+}
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'DM Sans', sans-serif;
+  flex-wrap: wrap;
+}
+.wrapper {
+  padding: 32px;
+  border: 1px solid var(--bg-second);
+  border-radius: 32px;
+  box-shadow: 0 0 28px -2px rgba(187, 255, 51, 0.1);
+}
+
+.main-title {
+  color: var(--text-light);
+  font-size: 40px;
+  margin: 0;
+}
+.title-span {
+  color: var(--green-primary);
+}
+.main-subtitle {
+  color: var(--text-second);
+  font-weight: 300;
+  margin: 12px 0;
+}
+.generate-btn {
+  background-color: var(--green-primary);
+  border: none;
+  padding: 12px 20px;
+  color: var(--bg-primary);
+  border-radius: 6px;
+  margin-top: 12px;
+  font-size: 16px;
+  transition: all 0.2s ease-in-out;
+}
+.generate-btn:hover {
+  background-color: var(--bg-second);
+  border: 1px solid var(--green-primary);
+  color: var(--green-primary);
+  cursor: pointer;
+}
+.password-section {
+  margin-top: 24px;
+  border-top: 1px solid var(--bg-second);
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  justify-content: center;
+  align-items: center;
+}
+.password-section p {
+  min-width: 150px;
+  text-align: center;
+  padding: 12px 20px;
+  background-color: var(--bg-second);
+  border-radius: 4px;
+  color: var(--green-primary);
+  margin-top: 24px;
+}
+.password-container {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.clip-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8px;
+  border-radius: 8px;
+  background-color: var(--green-primary);
+  color: var(--bg-primary);
+  border: none;
+  padding: 8px;
+  font-size: 8px;
+  transition: all 0.2s ease-in-out;
+}
+.clip-btn:hover {
+  background-color: var(--bg-second);
+  color: var(--green-primary);
+  cursor: pointer;
+}
+
+.password-length-input {
+  margin-left: 24px;
+  background-color: var(--bg-second);
+  border: none;
+  padding: 12px 8px;
+  color: var(--text-light);
+  border-radius: 6px;
+  font-size: 16px;
+  width: 150px;
+}
