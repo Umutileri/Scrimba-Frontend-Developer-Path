@@ -1,6 +1,8 @@
-<div align="center">
+# 🚀 My Frontend Development Journey
 
-<img src="frontend-developer-journey-banner.svg" width="100%" alt="Frontend Developer Journey Banner" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=200&section=header&text=Frontend%20Developer%20Journey&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+</p>
 
 **Learning by building. Growing with every project.**
 
