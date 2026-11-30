@@ -1,13 +1,16 @@
+<div align="center">
 
-# 🚀 My Frontend Development Journey
-
-![Frontend Developer Journey](./project-images/frontend-banner.png)
+<img src="frontend-developer-journey-banner.svg" width="100%" alt="Frontend Developer Journey Banner" />
 
 **Learning by building. Growing with every project.**
 
-🌐 **[View My Projects – Live Demo](https://umut-frontend-projects.netlify.app/)**
+🌐 [View My Projects – Live Demo](https://umut-frontend-projects.netlify.app/)
 
 A collection of my projects, exercises, and progress throughout the Scrimba Frontend Developer Path.
+
+</div>
+
+---
 
 ---
 
