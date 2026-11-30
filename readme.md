@@ -14,8 +14,6 @@ A collection of my projects, exercises, and progress throughout the Scrimba Fron
 
 ---
 
----
-
 ## 👨‍💻 About
 
 Welcome to my frontend development journey!
