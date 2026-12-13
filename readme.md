@@ -4,11 +4,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=200&section=header&text=Frontend%20Developer%20Journey&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
 
-<p align="center">
-  <b>Learning by building. Growing with every project.</b>
-  <br/>
-  A collection of my projects, exercises, and progress throughout the Scrimba Frontend Developer Path.
-</p>
+**Learning by building. Growing with every project.**
+
+🌐 [View My Projects – Live Demo](https://umut-frontend-projects.netlify.app/)
+
+A collection of my projects, exercises, and progress throughout the Scrimba Frontend Developer Path.
+
+</div>
 
 ---
 
@@ -19,6 +21,7 @@ Welcome to my frontend development journey!
 This repository is where I document my learning process, practice new concepts, and turn what I learn into practical projects.
 
 I'm following the Scrimba Frontend Developer Path and using this repository to track my progress, experiment with new technologies, and improve my development skills one project at a time.
+
 
 ## 🛠️ Technologies
 
